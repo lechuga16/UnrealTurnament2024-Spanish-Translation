@@ -38,3 +38,23 @@ Si ya tienes el doblaje en español, cierra el juego, guarda una copia de `Sound
 3. Guarda el archivo e inicia el juego.
 
 Si prefieres los textos en español con voces en inglés, aplica los pasos de localización de texto de tu edición y omite la copia de los archivos `.est_uax`.
+
+## Locutor de UT2003 con el juego en español
+
+El menú de audio oculta el locutor de UT2003 cuando el juego está en español. Para usar su doblaje, copia [`announcermain.est_uax`](Sounds/announcermain.est_uax) a `Sounds/` si todavía falta.
+
+Con el juego cerrado, abre `System/User.ini`. En `[UnrealGame.UnrealPlayer]`, reemplaza el valor de `CustomStatusAnnouncerPack` por el siguiente:
+
+```ini
+CustomStatusAnnouncerPack=UnrealGame.ClassicAnnouncer
+```
+
+Esto cambia el locutor de estado. El locutor de recompensas se configura por separado en `CustomRewardAnnouncerPack`.
+
+### Mostrar UT2003 en el menú de audio
+
+En **UT2004 (OldUnreal) 3374**, con el juego cerrado, abre `System/CacheRecords.ucl`. En la entrada `Announcer=` que contiene `ClassName=UnrealGame.ClassicAnnouncer`, cambia `EnglishOnly=1` por `EnglishOnly=0`. Al iniciar el juego, podrás elegir **UT2003** como locutor de estado en **Ajustes → Sonido**.
+
+En la prueba con el menú original de OldUnreal, abrir y cerrar el menú de audio conservó el valor de `User.ini` aunque el selector mostrara «Mujer». Elegir otra voz y guardar sí reemplazó el valor.
+
+Gracias a **Arkaivos** por señalar este ajuste en la guía de Steam.
