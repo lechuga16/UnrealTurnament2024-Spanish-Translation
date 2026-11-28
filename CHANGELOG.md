@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## 2026-11-27
+
+### Mejorado
+
+- Se incorporó `Sounds/NewTutorialSounds.est_uax` con las voces editadas por **EN0L4cs**. **(CitN) MiLLaGui** extrajo los audios y recompiló el paquete. [Issue #2](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/2)
+- Los dos clips que sonaban en francés en Combate mortal se reproducen en español. La nueva introducción omite «Unreal Tournament 2003».
+- Se editaron las dos primeras frases del tutorial de Carrera de Bombardeo y se ajustaron sus tiempos.
+- Se verificó la reproducción completa de ambos tutoriales en **UT2004 (Steam) 3369** y **UT2004 (OldUnreal) 3374**.
+
 ## 2026-11-24
 
 ### Corregido

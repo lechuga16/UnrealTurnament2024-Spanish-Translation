@@ -1,6 +1,6 @@
 # Unreal Tournament 2004 – Traducción al español
 
-Este repositorio reúne la traducción al español de **UT2004 (Steam)** y los paquetes de voz para **UT2004 (Steam)** y **UT2004 (OldUnreal)**, incluida la corrección del tutorial de Combate mortal.
+Este repositorio reúne la traducción al español de **UT2004 (Steam)** y los paquetes de voz para **UT2004 (Steam)** y **UT2004 (OldUnreal)**, incluido el paquete de audio actualizado para los tutoriales de Combate mortal y Carrera de Bombardeo.
 
 | Edición | Textos en español | Voces en español |
 | --- | --- | --- |
@@ -9,13 +9,18 @@ Este repositorio reúne la traducción al español de **UT2004 (Steam)** y los p
 
 [Registro de cambios](CHANGELOG.md)
 
-## Corrección del tutorial de Combate mortal
+## Audio de los tutoriales
 
-El paquete español de UT2004 reproduce dos clips en francés en el tutorial de Combate mortal (`DMTutorial_04` y `DMTutorial_10`). El repositorio incluye el [`NewTutorialSounds.est_uax`](Sounds/NewTutorialSounds.est_uax) del disco 3 de UT2003, que reproduce ambos clips en español. La introducción del tutorial conserva la mención a «Unreal Tournament 2003».
+El paquete [`NewTutorialSounds.est_uax`](Sounds/NewTutorialSounds.est_uax) actualiza el doblaje de ambos tutoriales.
 
-Verifiqué la reproducción de ambos clips en **UT2004 (Steam)**, versión 3369, y **UT2004 (OldUnreal)**, versión 3374. Gracias a **(CitN) MiLLaGui** por identificar el problema y documentar la corrección en el [issue #1](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/1).
+- En **Combate mortal**, los clips `DMTutorial_04` y `DMTutorial_10` se reproducen en español. La introducción editada omite la mención a «Unreal Tournament 2003».
+- En **Carrera de Bombardeo**, se editaron las dos primeras frases de la narración y se ajustaron sus tiempos.
 
-Si ya tienes el doblaje en español, cierra el juego, guarda una copia de `Sounds/NewTutorialSounds.est_uax` y sustitúyelo por el de este repositorio. Puedes comprobar el cambio en **Comunidad → Películas → Tutorial de Combate mortal**.
+Verifiqué la reproducción completa de ambos tutoriales en **UT2004 (Steam) 3369** y **UT2004 (OldUnreal) 3374**.
+
+Gracias a **EN0L4cs** por editar las voces y a **(CitN) MiLLaGui** por extraer los audios y recompilar el paquete. MiLLaGui también documentó las frases en francés. [Issue #2](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/2) · [Issue #1](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/1)
+
+Si ya tienes el doblaje en español, cierra el juego, guarda una copia de `Sounds/NewTutorialSounds.est_uax` y sustitúyelo por el de este repositorio. Para probarlo, abre **Comunidad → Películas** y reproduce **Tutorial de Combate mortal** y **Tutorial de Carrera de bombardeo**.
 
 ## Instalación en UT2004 (Steam)
 
@@ -26,10 +31,10 @@ Si ya tienes el doblaje en español, cierra el juego, guarda una copia de `Sound
 ## Instalación en UT2004 (OldUnreal)
 
 1. Comprueba si el juego ya incluye los textos en español en `SystemLocalized/est/`. Si faltan, descarga [UT2004-Localization](https://github.com/OldUnreal/UT2004-Localization) y copia su carpeta `est/` dentro de `SystemLocalized/`.
-2. Para instalar el doblaje y la corrección del tutorial, copia los `.est_uax` de [`Sounds/`](Sounds/) de este repositorio a la carpeta `Sounds` del juego.
+2. Para instalar el doblaje y el audio actualizado de los tutoriales, copia los `.est_uax` de [`Sounds/`](Sounds/) de este repositorio a la carpeta `Sounds` del juego.
 3. [Activa el español](#activar-el-español).
 
-**UT2004-Localization contiene solo archivos de texto.** Las voces en español y la corrección del tutorial se instalan desde este repositorio.
+**UT2004-Localization contiene solo archivos de texto.** Las voces en español y el audio actualizado de los tutoriales se instalan desde este repositorio.
 
 ## Activar el español
 
