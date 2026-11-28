@@ -7,7 +7,7 @@ Este repositorio reúne la traducción al español de **UT2004 (Steam)** y los p
 | **UT2004 (Steam)** | Carpeta [`System/`](System/) de este repositorio. | Archivos `.est_uax` de [`Sounds/`](Sounds/). |
 | **UT2004 (OldUnreal)** | Carpeta `SystemLocalized/est/` de OldUnreal. | Los mismos archivos `.est_uax` de [`Sounds/`](Sounds/). |
 
-[Registro de cambios](CHANGELOG.md)
+[Guía de Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1674950536) · [Registro de cambios](CHANGELOG.md)
 
 ## Audio de los tutoriales
 
