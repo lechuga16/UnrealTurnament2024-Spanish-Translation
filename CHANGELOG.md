@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 2026-11-28
+
+### Corregido
+
+- Se incorporó la toma final de `BRTutorialVO_02`, la segunda frase de Carrera de Bombardeo. **EN0L4cs** editó la voz y **(CitN) MiLLaGui** recompiló el paquete. [Issue #2](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/2)
+- Se verificó que el tutorial completo reproduce la toma nueva en **UT2004 (Steam) 3369** y **UT2004 (OldUnreal) 3374**. Los otros 49 clips coinciden con el paquete del 27 de noviembre.
+
 ## 2026-11-27
 
 ### Mejorado
