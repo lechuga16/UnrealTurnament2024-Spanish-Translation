@@ -63,3 +63,26 @@ En **UT2004 (OldUnreal) 3374**, con el juego cerrado, abre `System/CacheRecords.
 En la prueba con el menú original de OldUnreal, abrir y cerrar el menú de audio conservó el valor de `User.ini` aunque el selector mostrara «Mujer». Elegir otra voz y guardar sí reemplazó el valor.
 
 Gracias a **Arkaivos** por señalar este ajuste en la guía de Steam.
+
+## Locutor UT Clásico (UT99) con el juego en español
+
+Este locutor usa las voces del Unreal Tournament original. Con el juego cerrado, copia [`AnnouncerClassic.est_uax`](Sounds/AnnouncerClassic.est_uax) a `Sounds/` si ya tenías instalado el doblaje. Si es tu primera instalación, el archivo va incluido al copiar la carpeta de sonidos.
+
+### UT2004 (Steam)
+
+1. Abre `System/User.ini`. Si aún no existe, inicia el juego una vez y ciérralo.
+2. En la sección `[UnrealGame.UnrealPlayer]`, reemplaza el valor de `CustomStatusAnnouncerPack` por el siguiente y guarda el archivo.
+
+```ini
+CustomStatusAnnouncerPack=UnrealGame.UTClassicAnnouncer
+```
+
+### UT2004 (OldUnreal)
+
+1. Con el juego cerrado, abre `System/CacheRecords.ucl`.
+2. Busca la entrada `Announcer=` cuyo `ClassName` sea `UnrealGame.UTClassicAnnouncer`. En esa entrada, cambia `EnglishOnly=1` por `EnglishOnly=0` y guarda.
+3. Inicia el juego y elige **UT Clásico** en **Ajustes → Sonido → Status Announcer** (locutor de estado).
+
+El locutor de recompensas se configura por separado en `CustomRewardAnnouncerPack`. Algunos avisos, como el de arranque de la partida, usan la voz masculina de respaldo. El doblaje base incluye [`AnnouncerMale2k4.est_uax`](Sounds/AnnouncerMale2k4.est_uax) para esa voz en español.
+
+Se verificaron los avisos de un minuto y treinta segundos, la cuenta final y el mensaje de derrota en partidas locales de **UT2004 (Steam) 3369** y **UT2004 (OldUnreal) 3374**.

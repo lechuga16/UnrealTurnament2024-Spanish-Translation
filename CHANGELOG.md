@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 2026-12-01
+
+### Añadido
+
+- Se incorporó `Sounds/AnnouncerClassic.est_uax` con las voces en español de UT Clásico (UT99), adaptadas por **(CitN) MiLLaGui**. Gracias a **Arkaivos** por el ajuste del locutor de UT2003 que sirvió de base. [Issue #3](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/3)
+- Se documentó cómo activar el locutor de estado en **UT2004 (Steam)** y mostrarlo en el selector de **UT2004 (OldUnreal)**. Se verificó en partidas locales de Steam 3369 y OldUnreal 3374, y se comprobó que el selector de OldUnreal guarda la elección.
+
 ## 2026-11-28
 
 ### Corregido
