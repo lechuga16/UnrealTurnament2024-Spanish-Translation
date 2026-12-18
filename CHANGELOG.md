@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 2026-12-18
+
+### Corregido
+
+- Se actualizó `Sounds/NewTutorialSounds.est_uax` con la revisión del 15 de diciembre. **(CitN) MiLLaGui** siguió las indicaciones de **EN0L4cs** para corregir el chasquido en «es quizá» de la segunda frase de Carrera de Bombardeo (`BRTutorialVO_02`). [Issue #2](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/2)
+- Se verificaron las 12 intervenciones del tutorial en **UT2004 (Steam) 3369** y **UT2004 (OldUnreal) 3374**. En ambas ediciones, la frase corregida se escucha sin chasquidos y deja más de un segundo de pausa antes de la siguiente.
+
 ## 2026-12-01
 
 ### Añadido

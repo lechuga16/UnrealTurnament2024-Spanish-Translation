@@ -14,11 +14,11 @@ Este repositorio reúne la traducción al español de **UT2004 (Steam)** y los p
 El paquete [`NewTutorialSounds.est_uax`](Sounds/NewTutorialSounds.est_uax) actualiza el doblaje de ambos tutoriales.
 
 - En **Combate mortal**, los clips `DMTutorial_04` y `DMTutorial_10` se reproducen en español. La introducción editada omite la mención a «Unreal Tournament 2003».
-- En **Carrera de Bombardeo**, se editaron las dos primeras frases de la narración y se ajustaron sus tiempos.
+- En **Carrera de Bombardeo**, se editaron las dos primeras frases de la narración y se ajustaron sus tiempos. La revisión del 15 de diciembre de 2026 elimina el chasquido que se oía en «es quizá», en la segunda frase.
 
-Verifiqué la reproducción completa de ambos tutoriales en **UT2004 (Steam) 3369** y **UT2004 (OldUnreal) 3374**.
+Probé la nueva toma de Carrera de Bombardeo en **UT2004 (Steam) 3369** y **UT2004 (OldUnreal) 3374**. La frase se escucha completa y termina antes de que empiece la siguiente.
 
-Gracias a **EN0L4cs** por editar las voces y a **(CitN) MiLLaGui** por extraer los audios y recompilar el paquete. MiLLaGui también documentó las frases en francés. [Issue #2](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/2) · [Issue #1](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/1)
+Gracias a **EN0L4cs** por editar las voces y a **(CitN) MiLLaGui** por extraer los audios y recompilar el paquete. MiLLaGui también documentó las frases en francés y realizó los ajustes de diciembre siguiendo las indicaciones de EN0L4cs. [Issue #2](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/2) · [Issue #1](https://github.com/lechuga16/UnrealTurnament2024-Spanish-Translation/issues/1)
 
 Si ya tienes el doblaje en español, cierra el juego, guarda una copia de `Sounds/NewTutorialSounds.est_uax` y sustitúyelo por el de este repositorio. Para probarlo, abre **Comunidad → Películas** y reproduce **Tutorial de Combate mortal** y **Tutorial de Carrera de bombardeo**.
 
